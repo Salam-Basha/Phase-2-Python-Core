@@ -1,25 +1,67 @@
 # =======================================
-# Lesson 05: Dictionaries
+# LESSON 05: DICTIONARIES
 # =======================================
 
+# Create dictionary:
+# student = {"name": "Salam", "age": 18}
 
-#Exercise 1: Create a Dictionary
+# Access values:
+# student["name"]
+# student.get("name")
+
+# Add / Update:
+# student["city"] = "Nandyal"
+# student.update({"age": 19})
+
+# Remove:
+# student.pop("age")
+# student.popitem()
+# student.clear()
+
+# Dictionary methods:
+# student.keys()
+# student.values()
+# student.items()
+# student.copy()
+
+# Loop:
+# for key in student:
+#     print(key)
+#
+# for value in student.values():
+#     print(value)
+#
+# for key, value in student.items():
+#     print(key, value)
+
+# Membership:
+# "name" in student
+
+# Nested dictionary:
+# students["student1"]["name"]
+
+
+# =======================================
+# EXERCISE 1: CREATE A DICTIONARY
+# =======================================
 
 d = {
-    "name":"salam",
-    "age":18,
-    "branch":"CSE",
-    "college":"RGM"
+    "name": "Salam",
+    "age": 18,
+    "branch": "CSE",
+    "college": "RGM"
 }
 
 print(d)
 
 
-#Exercise 2: Accessing Values
+# =======================================
+# EXERCISE 2: ACCESSING VALUES
+# =======================================
 
 student = {
-    "name": "Alex",
-    "age": 20,
+    "name": "Salam",
+    "age": 18,
     "branch": "CSE"
 }
 
@@ -27,21 +69,24 @@ print(student.get("name"))
 print(student.get("branch"))
 
 
-#Exercise 3: Add and Update
+# =======================================
+# EXERCISE 3: ADD AND UPDATE
+# =======================================
 
 car = {
     "brand": "BMW",
     "model": "M4"
 }
 
-car["colour"] = "black"
+car["color"] = "Black"
+car.update({"model": "M5"})
+
 print(car)
 
-car.update({"model" : "M5"})
-print(car)
 
-
-#Exercise 4: Removing Elements
+# =======================================
+# EXERCISE 4: REMOVING ELEMENTS
+# =======================================
 
 mobile = {
     "brand": "Samsung",
@@ -53,12 +98,14 @@ mobile.pop("price")
 print(mobile)
 
 
-#Exercise 5: Dictionary Methods
+# =======================================
+# EXERCISE 5: DICTIONARY METHODS
+# =======================================
 
 person = {
-    "name": "John",
-    "age": 22,
-    "city": "Delhi"
+    "name": "Salam",
+    "age": 18,
+    "city": "Nyd"
 }
 
 print(person.keys())
@@ -66,7 +113,9 @@ print(person.values())
 print(person.items())
 
 
-#Challenge 🎯 — Student Marks Management
+# =======================================
+# CHALLENGE: STUDENT MARKS MANAGEMENT
+# =======================================
 
 #Print the student's name.
 #Print Python marks.
@@ -75,7 +124,6 @@ print(person.items())
 #Add a new subject "Physics": 88.
 #Print the updated dictionary.
 
-
 student = {
     "name": "Salam",
     "Python": 90,
@@ -83,20 +131,75 @@ student = {
     "Maths": 95
 }
 
+# Print name and Python marks
 print(student["name"])
 print(student["Python"])
 
-total = sum([student["Python"],
-             student["Java"],
-             student["Maths"]
-             ])
+# Calculate total
+total = sum([
+    student["Python"],
+    student["Java"],
+    student["Maths"]
+])
 
-print(total)
+print("Total:", total)
 
-avg = total/3
-print(avg)
+# Calculate average
+average = total / 3
+print("Average:", average)
 
+# Add new subject
 student["Physics"] = 88
+
+# Print updated dictionary
 print(student)
+
+
+# =======================================
+# EXTRA PRACTICE: LOOPING
+# =======================================
+
+student = {
+    "name": "Salam",
+    "age": 18,
+    "branch": "CSE"
+}
+
+# Print keys
+for key in student:
+    print(key)
+
+# Print values
+for value in student.values():
+    print(value)
+
+# Print keys and values
+for key, value in student.items():
+    print(key, ":", value)
+
+
+# =======================================
+# COMMON MISTAKES
+# =======================================
+
+# 1. Dictionaries use keys, not indexes.
+#    student["name"]  CORRECT
+#    student[0]       WRONG (unless 0 is a key)
+
+# 2. Duplicate keys are not allowed.
+#    The latest value replaces the previous one.
+
+# 3. get() returns None for a missing key by default.
+#    student.get("city")
+
+# 4. "name" in student checks keys, not values.
+
+# 5. pop() removes using a key.
+#    student.pop("age")
+
+# 6. items() returns key-value pairs.
+#    student.items()
+
+# 7. Dictionary keys must be unique and hashable.
 
 
