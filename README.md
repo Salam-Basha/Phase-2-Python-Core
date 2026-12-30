@@ -15,7 +15,7 @@ In this phase, I'll explore Python's core data structures, collections, error ha
 - [x] 06. Nested Data Structures
 
 ### 2. Working with Collections
-- [x] 07. Loops with Collections
+- [ ] 07. Loops with Collections
 - [ ] 08. List, Set & Dictionary Comprehensions
 - [ ] 09. Useful Built-in Functions
 
